@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIRTRIX website, blue, yellow, red and black</title>
+  <meta name="claude:search" content="Website for AIRTRIX Aerospace and Defence Technologies, an Indian company developing unmanned systems. Visitors browse home, team, projects, grants and roadmap, and opportunity pages. Metallic blue, yellow, red and black, with a turning star globe over a glowing horizon.">
+  <meta name="description" content="AIRTRIX develops next-generation unmanned air, ground and sea systems for the Indian Air Force, Indian Army and Indian Navy. Founded in Vadodara, Gujarat.">
+  <meta property="og:title" content="AIRTRIX Aerospace and Defence Technologies LLP">
+  <meta property="og:description" content="AIRTRIX develops next-generation unmanned air, ground and sea systems for the Indian Air Force, Indian Army and Indian Navy. Founded in Vadodara, Gujarat.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#06080c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add("js")</script>
+  <!-- Fonts: Anek, free to use (SIL Open Font License) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700&family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===== TOP MENU (same on every page) ===== -->
+  <header class="site-header">
+    <div class="wrap">
+      <a aria-label='AIRTRIX, home' class='logo' href="#home"></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="site-nav" id="menu" aria-label="Main">
+        <ul>
+          <li><a aria-current='page' href="#home">Home</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#roadmap">Grants &amp; Roadmap</a></li>
+          <li><a href="#opportunity">The Opportunity</a></li>
+          <li><a class='btn' href="#contact">Partner with us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main data-page="home" id=main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="dawn" aria-hidden="true"><div class="planet"></div><div class="rim"><i></i></div></div>
+      <div class="wrap">
+        <h1><b>AIRTRIX</b> <span>Aerospace and Defence Technologies LLP</span></h1>
+        <p class="tagline">By Indians, for Indians, created by Indians.</p>
+        <div class="actions">
+          <a class='btn' href="#projects">See our projects</a>
+          <a class="btn ghost" href="#contact">Partner with us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who we are -->
+    <section class="section">
+      <div class="wrap split">
+        <h2>Who we are</h2>
+        <div class="stack">
+          <p class="statement">We develop next-generation unmanned air, ground and sea systems for the Indian Air Force, Indian Army and Indian Navy.</p>
+          <p class="lead grey">Our purpose is to help India keep a technological advantage over its adversaries.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision -->
+    <section class="vision">
+      <div class="wrap">
+        <h2>To become India’s next big aerospace company.</h2>
+        <p>That is our long-term vision, and the reason AIRTRIX exists.</p>
+      </div>
+    </section>
+
+    <!-- Founding story -->
+    <section class="section">
+      <div class="wrap split">
+        <h2>Founded by a pilot and an engineer</h2>
+        <div class="stack">
+          <p class="lead">AIRTRIX was founded in Vadodara, Gujarat, in November 2026 by Arnav Naval Pal, a practising pilot, and Rahul Sunil Kumar, a mechanical engineering graduate.</p>
+          <p class="grey">They bring together experience from the cockpit and training in engineering, with a shared goal: next-generation defence technology made in India, for India.</p>
+          <p><a href="#team">Meet the team</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project previews -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Our projects</h2>
+        <div class="cards">
+          <a class='card' href="#shaurya">
+          <figure class="visual">
+            <span class="hindi" lang="hi" aria-hidden="true">शौर्य</span>
+            <figcaption>Visuals coming soon</figcaption>
+          </figure>
+            <div class="card-text">
+              <h3>Shaurya</h3>
+              <p class="grey">An air-launched unmanned strike drone.</p>
+              <span class="badge">In Development</span>
+            </div>
+          </a>
+          <a class='card' href="#baaz">
+          <figure class="visual">
+            <span class="hindi" lang="hi" aria-hidden="true">बाज़</span>
+            <figcaption>Visuals coming soon</figcaption>
+          </figure>
+            <div class="card-text">
+              <h3>Baaz</h3>
+              <p class="grey">A biomimetic (bird-inspired) unmanned aerial system.</p>
+              <span class="badge">In Development</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact form -->
+    <section class="section" id="contact">
+      <div class="wrap split">
+        <div class="stack">
+          <h2>Partner with us</h2>
+          <p class="lead grey">We would like to hear from the armed forces, industry, investors and research institutions.</p>
+        </div>
+
+        <!-- This form uses Netlify Forms. Netlify finds it when the site is uploaded, if form detection is on.
+             Messages appear in Netlify under Forms, where email alerts are also set up. -->
+        <form id="partner-form" name="partner" action="/" method="POST" data-netlify="true" netlify-honeypot="_gotcha">
+          <input type="hidden" name="form-name" value="partner">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="organisation">Organisation (optional)</label>
+            <input id="organisation" name="organisation" type="text" autocomplete="organization">
+          </div>
+          <div class="full">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <!-- Hidden trap field that catches spam robots. Leave it as it is. -->
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+          <p class="form-note full">Please do not send classified or sensitive information through this form.</p>
+          <div class="full"><button class="btn" type="submit">Send message</button></div>
+          <p class="form-status full" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main><main data-page="team" hidden>
+    <section class="page-head">
+      <div class="dawn" aria-hidden="true"><div class="planet"></div><div class="rim"><i></i></div></div>
+      <div class="wrap">
+        <h1>Our team</h1>
+        <p class="lead">Aviation, engineering, law and research, working on one goal.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <h2>Co-founders</h2>
+        <ul class="people">
+          <li>
+            <!-- TO ADD A PHOTO: save it as arnav.jpg and put this line just before </figure>:
+                 <img src="arnav.jpg" alt="Arnav Naval Pal"> -->
+            <figure class="photo">
+              <span aria-hidden="true">AP</span>
+              <figcaption>Photo coming soon</figcaption>
+            </figure>
+            <h3>Arnav Naval Pal</h3>
+            <p class="role">Co-Founder &amp; CEO</p>
+            <p class="grey">Arnav holds a Commercial Pilot Licence (CPL) and is a practising pilot.</p>
+          </li>
+          <li>
+            <!-- TO ADD A PHOTO: save it as rahul.jpg and put this line just before </figure>:
+                 <img src="rahul.jpg" alt="Rahul Sunil Kumar"> -->
+            <figure class="photo">
+              <span aria-hidden="true">RK</span>
+              <figcaption>Photo coming soon</figcaption>
+            </figure>
+            <h3>Rahul Sunil Kumar</h3>
+            <p class="role">Co-Founder &amp; CTO</p>
+            <p class="grey">Rahul is a mechanical engineering graduate.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <h2>Senior partners</h2>
+        <ul class="people">
+          <li>
+            <!-- TO ADD A PHOTO: save it as tia.jpg and put this line just before </figure>:
+                 <img src="tia.jpg" alt="Tia Aggarwal"> -->
+            <figure class="photo">
+              <span aria-hidden="true">TA</span>
+              <figcaption>Photo coming soon</figcaption>
+            </figure>
+            <h3>Tia Aggarwal</h3>
+            <p class="role">Senior Partner, Business &amp; Company Operations</p>
+            <p class="grey">Tia is a law graduate from Gujarat National Law University.</p>
+          </li>
+          <li>
+            <!-- TO ADD A PHOTO: save it as apurva.jpg and put this line just before </figure>:
+                 <img src="apurva.jpg" alt="Apurva Dhanpat"> -->
+            <figure class="photo">
+              <span aria-hidden="true">AD</span>
+              <figcaption>Photo coming soon</figcaption>
+            </figure>
+            <h3>Apurva Dhanpat</h3>
+            <p class="role">Senior Partner, Research &amp; Development</p>
+            <p class="grey">Apurva is a mechanical engineering graduate.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ADVISORS & MENTORS: hidden for now.
+         TO SHOW IT: delete the word  hidden  from the line below and fill in the details.
+         Copy everything from <li> to </li> to add another person. -->
+    <section class="section" hidden>
+      <div class="wrap split">
+        <h2>Advisors &amp; mentors</h2>
+        <ul class="people">
+          <li>
+            <!-- TO ADD A PHOTO: save it as advisor-1.jpg and put this line just before </figure>:
+                 <img src="advisor-1.jpg" alt="[ADVISOR NAME TBD]"> -->
+            <figure class="photo">
+              <span aria-hidden="true">A</span>
+              <figcaption>Photo coming soon</figcaption>
+            </figure>
+            <h3><mark class="tbd">[ADVISOR NAME TBD]</mark></h3>
+            <p class="role"><mark class="tbd">[ADVISOR ROLE TBD]</mark></p>
+            <p class="grey"><mark class="tbd">[ADVISOR BIO TBD]</mark></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main><main data-page="projects" hidden>
+    <section class="page-head">
+      <div class="dawn" aria-hidden="true"><div class="planet"></div><div class="rim"><i></i></div></div>
+      <div class="wrap">
+        <h1>Projects</h1>
+        <p class="lead">Two unmanned systems, both in development.</p>
+      </div>
+    </section>
+
+    <section class="section" id="shaurya">
+      <div class="wrap project">
+          <!-- TO ADD A PICTURE: replace this whole <figure> block with
+               <img src="shaurya.jpg" alt="Shaurya" style="width:100%"> -->
+          <figure class="visual">
+            <span class="hindi" lang="hi" aria-hidden="true">शौर्य</span>
+            <figcaption>Visuals coming soon</figcaption>
+          </figure>
+        <div class="stack">
+          <span class="badge">In Development</span>
+          <h2>Shaurya</h2>
+          <p class="lead">An air-launched unmanned strike drone.</p>
+          <!-- Only client-approved text goes here. Do not add specifications without approval. -->
+          <p class="grey">Classified. <a href="#contact">Contact to access.</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="baaz">
+      <div class="wrap project">
+          <!-- TO ADD A PICTURE: replace this whole <figure> block with
+               <img src="baaz.jpg" alt="Baaz" style="width:100%"> -->
+          <figure class="visual">
+            <span class="hindi" lang="hi" aria-hidden="true">बाज़</span>
+            <figcaption>Visuals coming soon</figcaption>
+          </figure>
+        <div class="stack">
+          <span class="badge">In Development</span>
+          <h2>Baaz</h2>
+          <p class="lead">A biomimetic (bird-inspired) unmanned aerial system.</p>
+          <!-- Only client-approved text goes here. Do not add specifications without approval. -->
+          <p class="grey">Classified. <a href="#contact">Contact to access.</a></p>
+        </div>
+      </div>
+    </section>
+  </main><main data-page="roadmap" hidden>
+    <section class="page-head">
+      <div class="dawn" aria-hidden="true"><div class="planet"></div><div class="rim"><i></i></div></div>
+      <div class="wrap">
+        <h1>Grants &amp; Roadmap</h1>
+        <p class="lead">How we plan to grow, from our founding to our long-term vision.</p>
+      </div>
+    </section>
+
+    <!-- Grants: never state that a grant was received until it is confirmed in writing -->
+    <section class="section">
+      <div class="wrap split">
+        <h2>Grants</h2>
+        <div class="stack">
+          <p class="lead grey">Grant details will be published here once they are confirmed.</p>
+          <!-- TO LIST GRANTS (only once confirmed in writing): remove these comment marks and fill in the details
+          <dl class="rows">
+            <div><dt>Applied for</dt><dd>GRANT NAME</dd></div>
+            <div><dt>Received</dt><dd>GRANT NAME</dd></div>
+          </dl> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Roadmap</h2>
+        <div class="route" style="--count:2">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100 100 0" fill="none" stroke="#e3242b" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+          <ol>
+            <li style="--n:0" class="done">
+              <p class="when">November 2026</p>
+              <h3>AIRTRIX is founded</h3>
+              <p class="grey">The company begins in Vadodara, Gujarat.</p>
+            </li>
+            <!-- TO ADD A MILESTONE: copy the block below out of this comment and fill it in. Number the steps in order
+                 with --n (0, 1, 2...), and set --count above to the total number of steps.
+            <li style="--n:1">
+              <p class="when">DATE</p>
+              <h3>MILESTONE</h3>
+              <p class="grey">DETAILS</p>
+            </li> -->
+            <li style="--n:1">
+              <p class="when">Long term</p>
+              <h3>Our vision</h3>
+              <p class="grey">To become India’s next big aerospace company.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main><main data-page="opportunity" hidden>
+    <section class="page-head">
+      <div class="dawn" aria-hidden="true"><div class="planet"></div><div class="rim"><i></i></div></div>
+      <div class="wrap">
+        <h1>The Opportunity</h1>
+        <p class="lead">Why India should build its own next-generation defence technology.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <h2>The problem we are solving</h2>
+        <div class="stack">
+          <p class="statement">India’s armed forces need modern unmanned systems that are designed and built at home.</p>
+          <p class="lead grey">Relying on imported technology can leave a country dependent on others for supply, support and upgrades. AIRTRIX wants to give India more capability of its own.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Why now, why India</h2>
+        <div class="reasons">
+          <div>
+            <h3>Self-reliance in defence technology</h3>
+            <p class="grey">Systems designed in India can be shaped around the needs of India’s own forces, and improved here as those needs change.</p>
+          </div>
+          <div>
+            <h3>Less dependence on imports</h3>
+            <p class="grey">Building at home keeps knowledge, skills and control of critical technology within the country.</p>
+          </div>
+        </div>
+        <div class="actions"><a class='btn' href="#contact">Partner with us</a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a aria-label='AIRTRIX, home' class='logo' href="#home"></a>
+          <p>AIRTRIX Aerospace and Defence Technologies LLP</p>
+          <p class="grey">By Indians, for Indians, created by Indians.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Pages</h2>
+          <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#roadmap">Grants &amp; Roadmap</a></li>
+          <li><a href="#opportunity">The Opportunity</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Contact</h2>
+          <dl>
+            <dt>Email</dt><dd><a href="mailto:aegisisdefenceandaerospace@gmail.com">aegisisdefenceandaerospace<wbr>@gmail.com</a></dd>
+            <dt>Phone</dt><dd><a href="tel:+918522812340">+91 85228 12340</a></dd>
+            <dt>Address</dt><dd>301, Rajshree Center, near Kala Ghoda Circle, Sayajiganj, Vadodara, Gujarat 390005, India</dd>
+            <!-- TO ADD LINKEDIN: put your page address in the line below and remove the comment marks
+            <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/company/YOUR-PAGE">AIRTRIX</a></dd> -->
+          </dl>
+        </div>
+      </div>
+      <p class="legal">© 2026 AIRTRIX Aerospace and Defence Technologies LLP. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

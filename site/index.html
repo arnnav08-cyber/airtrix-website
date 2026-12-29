@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIRTRIX Aerospace and Defence Technologies LLP</title>
+  <meta name="description" content="AIRTRIX develops next-generation unmanned air, ground and sea systems for the Indian Air Force, Indian Army and Indian Navy. Founded in Vadodara, Gujarat.">
+  <meta property="og:title" content="AIRTRIX Aerospace and Defence Technologies LLP">
+  <meta property="og:description" content="AIRTRIX develops next-generation unmanned air, ground and sea systems for the Indian Air Force, Indian Army and Indian Navy. Founded in Vadodara, Gujarat.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#06080c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add("js")</script>
+  <!-- Fonts: Anek, free to use (SIL Open Font License) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700&family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===== TOP MENU (same on every page) ===== -->
+  <header class="site-header">
+    <div class="wrap">
+      <a aria-label='AIRTRIX, home' class='logo' href='/'></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="site-nav" id="menu" aria-label="Main">
+        <ul>
+          <li><a aria-current='page' href='/'>Home</a></li>
+          <li><a href='/team'>Team</a></li>
+          <li><a href='/projects'>Projects</a></li>
+          <li><a href='/roadmap'>Grants &amp; Roadmap</a></li>
+          <li><a href='/opportunity'>The Opportunity</a></li>
+          <li><a class='btn' href='/#contact'>Partner with us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="dawn" aria-hidden="true"><div class="planet"></div><div class="rim"><i></i></div></div>
+      <div class="wrap">
+        <h1><b>AIRTRIX</b> <span>Aerospace and Defence Technologies LLP</span></h1>
+        <p class="tagline">By Indians, for Indians, created by Indians.</p>
+        <div class="actions">
+          <a class='btn' href='/projects'>See our projects</a>
+          <a class="btn ghost" href="#contact">Partner with us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who we are -->
+    <section class="section">
+      <div class="wrap split">
+        <h2>Who we are</h2>
+        <div class="stack">
+          <p class="statement">We develop next-generation unmanned air, ground and sea systems for the Indian Air Force, Indian Army and Indian Navy.</p>
+          <p class="lead grey">Our purpose is to help India keep a technological advantage over its adversaries.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision -->
+    <section class="vision">
+      <div class="wrap">
+        <h2>To become India’s next big aerospace company.</h2>
+        <p>That is our long-term vision, and the reason AIRTRIX exists.</p>
+      </div>
+    </section>
+
+    <!-- Founding story -->
+    <section class="section">
+      <div class="wrap split">
+        <h2>Founded by a pilot and an engineer</h2>
+        <div class="stack">
+          <p class="lead">AIRTRIX was founded in Vadodara, Gujarat, in November 2026 by Arnav Naval Pal, a practising pilot, and Rahul Sunil Kumar, a mechanical engineering graduate.</p>
+          <p class="grey">They bring together experience from the cockpit and training in engineering, with a shared goal: next-generation defence technology made in India, for India.</p>
+          <p><a href='/team'>Meet the team</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project previews -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Our projects</h2>
+        <div class="cards">
+          <a class='card' href='/projects#shaurya'>
+          <figure class="visual">
+            <span class="hindi" lang="hi" aria-hidden="true">शौर्य</span>
+            <figcaption>Visuals coming soon</figcaption>
+          </figure>
+            <div class="card-text">
+              <h3>Shaurya</h3>
+              <p class="grey">An air-launched unmanned strike drone.</p>
+              <span class="badge">In Development</span>
+            </div>
+          </a>
+          <a class='card' href='/projects#baaz'>
+          <figure class="visual">
+            <span class="hindi" lang="hi" aria-hidden="true">बाज़</span>
+            <figcaption>Visuals coming soon</figcaption>
+          </figure>
+            <div class="card-text">
+              <h3>Baaz</h3>
+              <p class="grey">A biomimetic (bird-inspired) unmanned aerial system.</p>
+              <span class="badge">In Development</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact form -->
+    <section class="section" id="contact">
+      <div class="wrap split">
+        <div class="stack">
+          <h2>Partner with us</h2>
+          <p class="lead grey">We would like to hear from the armed forces, industry, investors and research institutions.</p>
+        </div>
+
+        <!-- This form uses Netlify Forms. Netlify finds it when the site is uploaded, if form detection is on.
+             Messages appear in Netlify under Forms, where email alerts are also set up. -->
+        <form id="partner-form" name="partner" action="/" method="POST" data-netlify="true" netlify-honeypot="_gotcha">
+          <input type="hidden" name="form-name" value="partner">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="organisation">Organisation (optional)</label>
+            <input id="organisation" name="organisation" type="text" autocomplete="organization">
+          </div>
+          <div class="full">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <!-- Hidden trap field that catches spam robots. Leave it as it is. -->
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+          <p class="form-note full">Please do not send classified or sensitive information through this form.</p>
+          <div class="full"><button class="btn" type="submit">Send message</button></div>
+          <p class="form-status full" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a aria-label='AIRTRIX, home' class='logo' href='/'></a>
+          <p>AIRTRIX Aerospace and Defence Technologies LLP</p>
+          <p class="grey">By Indians, for Indians, created by Indians.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Pages</h2>
+          <ul>
+          <li><a href='/'>Home</a></li>
+          <li><a href='/team'>Team</a></li>
+          <li><a href='/projects'>Projects</a></li>
+          <li><a href='/roadmap'>Grants &amp; Roadmap</a></li>
+          <li><a href='/opportunity'>The Opportunity</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Contact</h2>
+          <dl>
+            <dt>Email</dt><dd><a href="mailto:aegisisdefenceandaerospace@gmail.com">aegisisdefenceandaerospace<wbr>@gmail.com</a></dd>
+            <dt>Phone</dt><dd><a href="tel:+918522812340">+91 85228 12340</a></dd>
+            <dt>Address</dt><dd>301, Rajshree Center, near Kala Ghoda Circle, Sayajiganj, Vadodara, Gujarat 390005, India</dd>
+            <!-- TO ADD LINKEDIN: put your page address in the line below and remove the comment marks
+            <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/company/YOUR-PAGE">AIRTRIX</a></dd> -->
+          </dl>
+        </div>
+      </div>
+      <p class="legal">© 2026 AIRTRIX Aerospace and Defence Technologies LLP. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
