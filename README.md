@@ -1,14 +1,11 @@
 # AIRTRIX website
 
-The website of AIRTRIX Aerospace and Defence Technologies LLP. Plain HTML, CSS and JavaScript, with no build step.
+Plain HTML, CSS and JavaScript.
 
 - `site/`: the website, and the folder to publish
-- `preview/`: the same pages combined into one file, for sharing a preview
+- `preview/`: the same pages in one file, for sharing a preview
+- `build.py`: all page words. Edit it, then run `python3 build.py`
+- `tools/pictures.py`: makes the 3D pictures (needs `pip install bpy`)
 - `netlify.toml`: tells Netlify to publish `site/`
 
-## Contact form
-The form on the home page uses Netlify Forms. In Netlify, open **Forms**, turn on form detection, then deploy again. Set up email alerts in the form notification settings.
-
-## Editing
-- Colours are at the top of `site/style.css`.
-- Search the HTML files for `TO ADD` to find where photos, LinkedIn, grants and milestones go.
+Colours are at the top of `site/style.css`. The contact form uses Netlify Forms: turn on form detection in Netlify, then deploy again.
